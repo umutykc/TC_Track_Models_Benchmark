@@ -1,0 +1,3 @@
+model,temp_scale,rmse_ms,nll_cal,cov90_cal,epi_ratio_hi_shear,err_unc_spearman,along_rmse_ms,cross_rmse_ms
+Physics-Residual (5x HetMLP),0.901,1.723,0.978,0.812,5.701,0.263,1.829,1.61
+Pure NN (5x HetMLP),0.888,1.747,0.999,0.814,6.718,0.258,1.853,1.633
